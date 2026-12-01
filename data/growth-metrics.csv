@@ -1,6 +1,4 @@
 date,engaged_sessions,avg_session_duration_s,page_views,articles_engaged_sessions,articles_avg_session_duration_s,articles_page_views,search_clicks,search_impressions,discover_clicks,discover_impressions
-2026-08-30,,,,,,,85,7103,0,0
-2026-08-31,,,,,,,124,8040,0,0
 2026-09-01,,,,,,,121,9042,0,0
 2026-09-02,,,,,,,118,9082,0,0
 2026-09-03,,,,,,,128,9182,0,0
@@ -89,3 +87,5 @@ date,engaged_sessions,avg_session_duration_s,page_views,articles_engaged_session
 2026-11-25,,,,,,,143,11139,0,0
 2026-11-26,,,,,,,151,11210,0,0
 2026-11-27,,,,,,,146,11709,0,0
+2026-11-28,,,,,,,129,12226,0,0
+2026-11-29,,,,,,,143,12463,0,0
